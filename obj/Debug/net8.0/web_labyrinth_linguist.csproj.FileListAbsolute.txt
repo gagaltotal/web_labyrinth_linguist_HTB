@@ -1,0 +1,14 @@
+/home/ghostgtr666/web_labyrinth_linguist/bin/Debug/net8.0/web_labyrinth_linguist
+/home/ghostgtr666/web_labyrinth_linguist/bin/Debug/net8.0/web_labyrinth_linguist.deps.json
+/home/ghostgtr666/web_labyrinth_linguist/bin/Debug/net8.0/web_labyrinth_linguist.runtimeconfig.json
+/home/ghostgtr666/web_labyrinth_linguist/bin/Debug/net8.0/web_labyrinth_linguist.dll
+/home/ghostgtr666/web_labyrinth_linguist/bin/Debug/net8.0/web_labyrinth_linguist.pdb
+/home/ghostgtr666/web_labyrinth_linguist/obj/Debug/net8.0/web_labyrinth_linguist.GeneratedMSBuildEditorConfig.editorconfig
+/home/ghostgtr666/web_labyrinth_linguist/obj/Debug/net8.0/web_labyrinth_linguist.AssemblyInfoInputs.cache
+/home/ghostgtr666/web_labyrinth_linguist/obj/Debug/net8.0/web_labyrinth_linguist.AssemblyInfo.cs
+/home/ghostgtr666/web_labyrinth_linguist/obj/Debug/net8.0/web_labyrinth_linguist.csproj.CoreCompileInputs.cache
+/home/ghostgtr666/web_labyrinth_linguist/obj/Debug/net8.0/web_labyrinth_linguist.dll
+/home/ghostgtr666/web_labyrinth_linguist/obj/Debug/net8.0/refint/web_labyrinth_linguist.dll
+/home/ghostgtr666/web_labyrinth_linguist/obj/Debug/net8.0/web_labyrinth_linguist.pdb
+/home/ghostgtr666/web_labyrinth_linguist/obj/Debug/net8.0/web_labyrinth_linguist.genruntimeconfig.cache
+/home/ghostgtr666/web_labyrinth_linguist/obj/Debug/net8.0/ref/web_labyrinth_linguist.dll
